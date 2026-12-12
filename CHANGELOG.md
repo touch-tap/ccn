@@ -1,12 +1,6 @@
 # Changelog
 
-## 0.4.6 (not released)
-
-> **Do not release before the Antigravity Notifier phone apps are live on the App Store and
-> Google Play.** This version suggests Antigravity Notifier to people who use Google Antigravity.
-> On 27 Nov 2026 both apps were still in store review, so the suggestion links to
-> antigravitynotifier.com and never to a store; released earlier, it would send people to a
-> website with no app to download.
+## 0.4.6
 
 - **Windows: a hook could be kept waiting by ccn's own background work.** The daily update check
   and the anonymous setup events are started by the hook and outlive it, and on Windows they kept
