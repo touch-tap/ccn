@@ -1,5 +1,5 @@
 {
-    "version": "0.4.5",
+    "version": "0.4.6",
     "description": "Claude Code Notifier for the terminal: phone notifications and approvals for Claude Code",
     "homepage": "https://claudecodenotifier.com/cli",
     "license": {
@@ -11,12 +11,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/touch-tap/ccn/releases/download/v0.4.5/ccn-x86_64-pc-windows-msvc.zip",
-            "hash": "f32f316f7ba6ee24b70ecaa2c82af797e81450ae7f07de7748be893ad2ff099c"
+            "url": "https://github.com/touch-tap/ccn/releases/download/v0.4.6/ccn-x86_64-pc-windows-msvc.zip",
+            "hash": "5edf5c23e03c22b1139d534adf38bd74b2198c6867f73547463e84ff199f8d1e"
         },
         "arm64": {
-            "url": "https://github.com/touch-tap/ccn/releases/download/v0.4.5/ccn-aarch64-pc-windows-msvc.zip",
-            "hash": "24887f265ae3fc9668e001a6a1819f834620fd68465ebeeab3c4e2ba134f7adf"
+            "url": "https://github.com/touch-tap/ccn/releases/download/v0.4.6/ccn-aarch64-pc-windows-msvc.zip",
+            "hash": "ca087b127c881ecd77e3dd58655cb1df32340f8926f347d43c72aeb5dec745e0"
         }
     },
     "bin": "ccn.exe",
